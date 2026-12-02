@@ -104,7 +104,7 @@ export const CommunityPage = () => {
               リアルタイム質問・交流・お問い合わせ
             </span>
             <h1 className="text-xl sm:text-2xl font-extrabold">
-              実学系チャンネル コミュニティ
+              仮タイトル コミュニティ
             </h1>
             <p className="text-xs sm:text-sm text-cream-200 leading-relaxed max-w-2xl">
               教材を進めていてわからなかった点の質問や、Canvaで作ったスライドの成果発表・フィードバック交換ができる場所です。リアルタイムでの相談や運営への連絡は <strong>Discordサーバー</strong>（またはGoogleフォーム）からお気軽にどうぞ！

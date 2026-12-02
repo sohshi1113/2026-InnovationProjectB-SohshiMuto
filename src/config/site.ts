@@ -2,7 +2,7 @@
  * サイト共通設定（外部URLなどはここを1箇所書き換えるだけで全ページに反映されます）
  */
 export const SITE_CONFIG = {
-  name: "実学系チャンネル",
+  name: "仮タイトル",
   subtitle: "プレゼン講座・学びのコミュニティ",
   author: "武藤 壮志",
   description:
