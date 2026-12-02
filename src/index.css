@@ -1,1 +1,160 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Meiryo", sans-serif;
+
+  /* 実学系チャンネル カラーパレット（薄クリーム × 濃茶統一） */
+  --color-cream-50: #FCF9F5;
+  --color-cream-100: #FAF5EE;
+  --color-cream-200: #F3E9DD;
+  --color-cream-300: #E5D6C5;
+
+  --color-brand-50: #FAF3EC;
+  --color-brand-100: #F2E4D6;
+  --color-brand-200: #E2C8AF;
+  --color-brand-300: #C9A17E;
+  --color-brand-400: #A56A3F;
+  --color-brand-500: #854B22;
+  --color-brand-600: #6B3612;
+  --color-brand-700: #55280B;
+  --color-brand-800: #411E08;
+  --color-brand-900: #2C1304;
+
+  --color-ink-400: #8E7F72;
+  --color-ink-500: #6F6053;
+  --color-ink-600: #54473C;
+  --color-ink-700: #3E342B;
+  --color-ink-800: #2C241E;
+  --color-ink-900: #1D1713;
+
+  --color-leaf-50: #EFF8F2;
+  --color-leaf-200: #C2E5CE;
+  --color-leaf-600: #2F7D4A;
+  --color-leaf-700: #24633A;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream-100);
+  color: var(--color-ink-800);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 記事・講座本文（Markdown）の読みやすいスタイル */
+.prose-jitsugaku {
+  color: var(--color-ink-700);
+  line-height: 1.85;
+  font-size: 0.96rem;
+}
+
+.prose-jitsugaku h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-brand-800);
+  border-left: 5px solid var(--color-brand-600);
+  background-color: var(--color-cream-50);
+  padding: 0.5rem 0.85rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  border-radius: 0 0.375rem 0.375rem 0;
+}
+
+.prose-jitsugaku h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-brand-700);
+  margin-top: 1.5rem;
+  margin-bottom: 0.65rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px dashed var(--color-cream-300);
+}
+
+.prose-jitsugaku p {
+  margin-bottom: 1rem;
+}
+
+.prose-jitsugaku ul {
+  list-style-type: disc;
+  padding-left: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.prose-jitsugaku ol {
+  list-style-type: decimal;
+  padding-left: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.prose-jitsugaku li {
+  margin-bottom: 0.35rem;
+}
+
+.prose-jitsugaku strong {
+  color: var(--color-brand-800);
+  font-weight: 700;
+}
+
+.prose-jitsugaku blockquote {
+  border-left: 4px solid var(--color-brand-400);
+  background-color: var(--color-brand-50);
+  padding: 0.85rem 1rem;
+  margin: 1.25rem 0;
+  border-radius: 0 0.5rem 0.5rem 0;
+  color: var(--color-ink-700);
+}
+
+.prose-jitsugaku blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.prose-jitsugaku table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0;
+  font-size: 0.875rem;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  border: 1px solid var(--color-cream-300);
+}
+
+.prose-jitsugaku th {
+  background-color: var(--color-brand-700);
+  color: #ffffff;
+  text-align: left;
+  padding: 0.6rem 0.85rem;
+  font-weight: 700;
+}
+
+.prose-jitsugaku td {
+  padding: 0.6rem 0.85rem;
+  border-top: 1px solid var(--color-cream-200);
+  background-color: #ffffff;
+}
+
+.prose-jitsugaku tr:nth-child(even) td {
+  background-color: var(--color-cream-50);
+}
+
+.prose-jitsugaku a {
+  color: var(--color-brand-600);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.prose-jitsugaku a:hover {
+  color: var(--color-brand-800);
+}
+
+.prose-jitsugaku code {
+  background-color: var(--color-cream-200);
+  color: var(--color-brand-800);
+  padding: 0.12rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+}
+
+.prose-jitsugaku hr {
+  border: 0;
+  border-top: 1px solid var(--color-cream-300);
+  margin: 1.75rem 0;
+}
