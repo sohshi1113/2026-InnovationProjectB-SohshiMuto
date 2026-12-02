@@ -9,4 +9,7 @@ export default defineConfig({
     tailwindcss(),
   ],
   base: '/2026-InnovationProjectB-SohshiMuto/',
+  define: {
+    'import.meta.env.VITE_ASSET_VERSION': JSON.stringify(String(Date.now())),
+  },
 })

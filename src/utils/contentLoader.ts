@@ -6,6 +6,8 @@ import type {
   MarkdownSection,
 } from "../types/content";
 
+const ASSET_VERSION = String(import.meta.env.VITE_ASSET_VERSION ?? "20261202");
+
 /**
  * BASE_URL を考慮して public 配下の画像パスを解決する
  */
@@ -16,7 +18,8 @@ export const resolveAssetUrl = (path?: string): string | undefined => {
     ? import.meta.env.BASE_URL
     : `${import.meta.env.BASE_URL}/`;
   const clean = path.replace(/^\/+/, "");
-  return `${base}${clean}`;
+  const sep = clean.includes("?") ? "&" : "?";
+  return `${base}${clean}${sep}v=${ASSET_VERSION}`;
 };
 
 interface ParsedMarkdown {
